@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <title>Trabaja con nosotros</title>
+    <link rel='stylesheet' type='text/css' href='style_CSS.css'>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><strong><a href="trabajo_de_enfoque.html">Inicio</a></strong></li>
+                <li><strong><a href="los_productos.html">Productos y servicios</a></strong></li>
+                <li><strong><a href="#">Prueba de nivel</a></strong></li>
+                <li><strong><a href="trabajo_de_enfoque.html#quienessomos">¿Quiénes somos?</a></strong></li>
+                <li><strong><a href="contacto.html">Contacto</a></strong></li>
+                <li><strong><a href="trabaja_con_nosotros.html">Trabaja con nosotros</a></strong></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="info">
+            <form action="php" method="post">
+                <h3>Si quieres trabajar con nosotros</h3>
+                <h3>rellena todos los campos y envia tu CV</h3>
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <p>Nombre: <input type="text" name="nombre" size="45"
+                            placeholder="Escribe tus appellidos y el nombre"> </p>
+                    <p>DNI: <input type="text" pattern="^([XxYyZz]\d{7}|\d{8})[A-Za-z]$"></p>
+                    <p>Sexo: <input type="radio" name="sexo" value="Hombre">Hombre <input type="radio" name="sexo"
+                            value="Mujer">Mujer</p>
+                    <p>Fecha de nacimiento: <input type="date"></p>
+                    <p>Ciudad: <input type="text" name="ciudad" size="45" placeholder="Escibe ciudad dónde vives">
+                    </p>
+                    <p>Nacionalidad: <input type="text" name="nacionalidad" size="45"></p>
+                    <p>Código postal:<input type="text" name="cod.postal" size="10"></p>
+                    <p>Teléfono: <input type="text" name="teléfono" size="15"></p>
+                    <p>Email: <input type="email" name="email" size="45" placeholder="Escibe tu correo electrónico">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Formación</legend>
+                    <p>Título: <input type="text" name="título" size="45"
+                            placeholder="Escibe el título que has realizado"></p>
+                    <p>Año de inicio: <input type="date"></p>
+                    <p>Año de finalización: <input type="date"></p>
+                </fieldset>
+                <fieldset>
+                    <legend>Idiomas</legend>
+                    <input type="text" name="idioma" size="25" placeholder="Escibe el idioma que conoces">
+                    <label for="hablado">Hablado</label>
+                    <select id="hablado" name="hablado">
+                        <option>Excelente</option>
+                        <option>Bien</option>
+                        <option>Regular</option>
+                        <option>Nada</option>
+                    </select>
+                    <label for="leido">Leído</label>
+                    <select id="leido" name="leido">
+                        <option>Excelente</option>
+                        <option>Bien</option>
+                        <option>Regular</option>
+                        <option>Nada</option>
+                    </select>
+                    <label for="leido">Escrito</label>
+                    <select id="escrito" name="escrito">
+                        <option>Excelente</option>
+                        <option>Bien</option>
+                        <option>Regular</option>
+                        <option>Nada</option>
+                    </select>
+                </fieldset><br>
+                <input type="submit" value="Enviar"> <input type="reset" value="Borrar">
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>También puedes visitarnos en:</p>
+        <div class="link">
+            <a href="https://www.instagram.com/w3schools.com_official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                target="_blank"><img src="Imagenes/1.png" alt="instagram"></a>
+            <a href="https://www.facebook.com/w3schoolscom/" target="_blank"><img src="Imagenes/2.png" alt="facebook"></a>
+            <a href="https://x.com/W3Schoolsdotcom" target="_blank"><img src="Imagenes/3.png" alt="twitter"></a>
+        </div>
+    </footer>
+</body>
+
+</html>
